@@ -4,8 +4,8 @@ A responsive portfolio with two playable browser projects, a previous hackathon 
 
 ## Explore
 
-- **RouteLab** (`projects/route-lab/`): edit a grid and compare breadth-first search with A*. Includes wall drawing, movable endpoints, presets, animation controls, path metrics, and keyboard editing.
-- **Echo** (`projects/echo-memory/`): repeat an expanding four-pad pattern. Includes keyboard controls, optional synthesized audio, replay, a local personal best, and distinct shapes.
+- **[RouteLab](https://github.com/N1kmehr/route-lab)** (`projects/route-lab/`): edit a grid and compare breadth-first search with A*. Includes wall drawing, movable endpoints, presets, animation controls, path metrics, and keyboard editing.
+- **[Echo](https://github.com/N1kmehr/echo-memory)** (`projects/echo-memory/`): repeat an expanding four-pad pattern. Includes keyboard controls, optional synthesized audio, replay, a local personal best, and distinct shapes.
 - **Delatio**: a description of the earlier team project, kept separate from the playable browser projects. No public Delatio demo or source is claimed.
 
 ## Run locally
