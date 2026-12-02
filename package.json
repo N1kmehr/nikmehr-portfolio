@@ -1,0 +1,14 @@
+{
+  "name": "nikmehr-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Nikmehr Davoodi's portfolio with two interactive browser projects",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test projects/*/tests/*.test.js",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
