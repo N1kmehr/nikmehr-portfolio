@@ -1,5 +1,7 @@
 # Nikmehr Davoodi — Portfolio
 
+**[Visit the live portfolio](https://nikmehr-portfolio.vercel.app)**
+
 A responsive portfolio with two playable browser projects, a previous hackathon project, résumé download, and contact links. Built with HTML, CSS, and JavaScript. No runtime dependencies, accounts, API keys, or tracking.
 
 ## Explore
@@ -37,7 +39,7 @@ Import this repository into Vercel. The included `vercel.json` sets:
 - Output: `dist`
 - Framework: Other / static
 
-No environment variables or paid services are needed. Deployment is not claimed until a live deployment URL is verified.
+No environment variables or paid services are needed. The production site is deployed at https://nikmehr-portfolio.vercel.app.
 
 ## Structure
 

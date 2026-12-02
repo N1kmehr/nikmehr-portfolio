@@ -1,5 +1,7 @@
 # Echo
 
+**[Try the live project](https://nikmehr-portfolio.vercel.app/projects/echo-memory/)** · **[Portfolio](https://nikmehr-portfolio.vercel.app/)**
+
 A pattern memory game: watch four pads light up, repeat the sequence, and add one more each round.
 
 ## Features
